@@ -1,10 +1,16 @@
 # atlas-064-resonantgand
 
-Sample-free physical-modeling virtual grand piano
+**Soundboard** · Couple three detuned strings to a soundboard.
+
+![Atlas 064 Soundboard CLAP editor with Hammer, Bridge, Decay and Duplex controls](docs/screenshot.png)
+
+[More in Keys and strings](https://github.com/offlineartisan/gedk-atlas#keys-and-strings) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [cyrcule/ResonantGand](https://github.com/cyrcule/ResonantGand) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Sample-free physical-modeling virtual grand piano
 
 ## Download (Linux & macOS CLAP)
 
